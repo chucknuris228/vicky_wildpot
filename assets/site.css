@@ -47,9 +47,9 @@ section{padding:clamp(70px,10vw,130px) 0}
 .btn.light{background:var(--paper);color:var(--ink)}
 .btn.line{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
 .hero{padding:120px 0 0;position:relative;overflow:hidden}
-.hero .tag{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
-.hero .tag span{font:600 clamp(16px,1.8vw,22px)/1 'IBM Plex Sans',sans-serif;letter-spacing:-.01em;text-transform:none;color:var(--ink);background:var(--paper2);padding:12px 18px;border-radius:99px}
-.hero .tag span:first-child{background:var(--clay);color:#fff}
+.hero .tag{display:flex;flex-wrap:wrap;align-items:center;gap:6px 0;margin-bottom:22px}
+.hero .tag span{font:700 clamp(17px,1.9vw,23px)/1.2 'IBM Plex Sans',sans-serif;letter-spacing:-.01em;text-transform:none;color:var(--clay)}
+.hero .tag span+span:before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ink);opacity:.35;margin:0 12px;vertical-align:middle}
 .hero h1{font-weight:300;letter-spacing:-.055em;line-height:.88;font-size:clamp(58px,10.5vw,168px)}
 .hero h1 b{font-weight:700;color:var(--clay)}
 .hero h1 span{display:block;opacity:0;transform:translateY(50px);animation:up 1s cubic-bezier(.2,.7,.2,1) forwards}
